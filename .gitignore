@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Окружение
+.env
+venv/
+env/
+
+# Базы данных
+*.db
+*.sqlite3
+
+# Миграции
+app/alembic/versions/
+
+# IDE
+.vscode/
+.idea/
+
+# Тестирование
+.pytest_cache/
+.coverage
+htmlcov/
